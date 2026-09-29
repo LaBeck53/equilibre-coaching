@@ -9,6 +9,11 @@ html, body {
   max-width: 100%;
 }
 
+/* ---- Logo navbar : taille réduite sur mobile ---- */
+@media (max-width: 480px) {
+  .nav-logo-img { height: 40px; }
+}
+
 /* ---- Images & médias fluides ---- */
 img, svg, video, iframe, embed {
   max-width: 100%;
