@@ -1,8 +1,8 @@
 # Charlotte Chatel Coaching — Documentation Projet
 
-> Version 2.0 — Septembre 2026
+> Version 2.1 — Novembre 2026
 > Développé par : Julien Bechkri
-> Client : Charlotte Chatel — Coach professionnelle certifiée ICF/RNCP
+> Client : Charlotte Chatel — Coach professionnelle (certification RNCP 6, IFOD) · adhérente EMCC et ICF
 
 ---
 
@@ -24,15 +24,19 @@
 ## 1. Contexte & Objectifs
 
 ### La cliente
-- Coach indépendante certifiée ICF/RNCP, ancienne DRH
-- 15 ans d'expérience en ressources humaines
-- Basée en Normandie (Eure · 27), intervient aussi sur Paris et en visio
-- Spécialités : coaching de managers, coaching RH/entreprises, équicoaching, séminaires d'entreprise
+- Coach professionnelle indépendante, fondatrice de Charlotte Chatel Coaching (sept. 2026)
+- Certification Coach Professionnel RNCP 6 (IFOD, mars–déc. 2026) · adhérente EMCC et ICF (**pas** certifiée ICF)
+- 15 ans dans les ressources humaines (ses propres mots) : NOVENCIA Group (2014–2019), Devoteam HRBP (2019–2022), Younited HRBP Tech & Product (2022–2024), Theodo Head of People (2024–2026)
+- Formation : Master II Management des RH et Relations sociales (ISGP), Licence de droit (Panthéon-Assas), Lean Practitioner (Institute Lean France)
+- Intervient à Paris, dans les Hauts-de-Seine (92) et à Évreux / Eure (27), à domicile ou en visio ; France entière en visio
+- Profils : LinkedIn https://www.linkedin.com/in/charlotte-c-b1946143/ · Priorise https://priorise.fr/praticiens/charlotte-chatel
 
 ### Ce qui la différencie
-- **Background RH terrain** (DRH groupe 800 personnes) → elle parle le langage de l'entreprise
-- **Équicoaching** (coaching avec médiation équine) → rareté forte sur le marché
-- **Double cible** : entreprises (prioritaire) + particuliers (secondaire)
+- **Background RH terrain** (HRBP puis Head of People en entreprises de conseil et de la tech) → elle parle le langage de l'entreprise
+- **Approche humaniste** : écoute, authenticité, non-jugement, confidentialité ; « trouver, prendre ou retrouver sa place »
+- **Double cible à égalité** : entreprises **et** particuliers
+
+> **Règle d'or (validée par Charlotte) : aucune information fausse sur le site.** Pas de chiffres inventés, pas de faux témoignages, pas de certification non obtenue.
 
 ### Objectifs du site
 | Priorité | Objectif |
@@ -40,7 +44,7 @@
 | 1 | Générer des prises de contact (leads) |
 | 2 | Référencement Google (SEO local + national) |
 | 3 | Image professionnelle, crédible et humaine |
-| 4 | Valoriser l'équicoaching comme différenciateur fort |
+| 4 | Inspirer confiance par l'authenticité (vrais avis, vrai parcours) |
 
 ---
 
@@ -51,10 +55,10 @@
 - **Navigation** : menu sticky avec dropdowns (z-index corrigé), hamburger mobile, maillage interne
 - **Formulaire de contact** : HTML natif (à brancher sur Formspree ou Netlify Forms)
 - **Prise de RDV** : intégration Calendly (placeholder — URL à remplacer)
-- **Blog** : statique HTML (3 articles rédigés + page listing)
+- **Blog** : statique HTML (7 articles publiés + page listing avec filtres par catégorie)
+- **Avis clients** : vrais avis Priorise sur l'accueil (3), coaching individuel (2) et la page `avis.html` (tous) ; lien « Laisser un avis » vers Priorise
 - **Scroll reveal** : animations d'apparition au scroll (IntersectionObserver)
-- **Compteurs animés** : statistiques (15 ans, 200 managers…)
-- **FAQ Accordion** : pages coaching et équicoaching
+- **FAQ Accordion** : pages coaching
 - **Responsive / Mobile first** : breakpoints 480 / 768 / 1024px — `css/style.css` + `css/mobile.css`
 - **Pages légales** : mentions légales, politique de confidentialité (RGPD), CGV
 
@@ -63,7 +67,7 @@
 - Newsletter (Mailchimp / Brevo)
 - Analytics (Google Analytics 4 ou Plausible)
 - Chat / WhatsApp flottant
-- Témoignages dynamiques
+- Formulaire d'avis sur le site (volontairement non fait : site statique, avis non vérifiables → on passe par Priorise)
 
 ---
 
@@ -72,18 +76,21 @@
 ```
 equilibre-coaching/
 │
-├── index.html                      ← Page d'accueil (orientée entreprises)
-├── a-propos.html                   ← Parcours + certifications + valeurs + photo Charlotte
-├── coaching-managers.html          ← Page SEO prioritaire entreprises
+├── index.html                      ← Page d'accueil (entreprises ET particuliers)
+├── a-propos.html                   ← Histoire, frise réelle, formations, lien LinkedIn
+├── coaching-managers.html          ← Page SEO entreprises (+ encart « Ces situations vous parlent »)
 ├── coaching-entreprises.html       ← Accompagnement DRH / RH
-├── coaching-individuel.html        ← Particuliers (transition, bilan, sens)
-├── equicoaching.html               ← Page différenciante signature (hero atmosphérique)
-├── seminaires.html                 ← Séminaires & team building
-├── blog.html                       ← Listing des articles
-├── blog-article-1.html             ← "Manager en difficulté" (~900 mots)
-├── blog-article-2.html             ← "Équicoaching & leadership" (~800 mots)
-├── blog-article-3.html             ← "100 premiers jours manager" (~950 mots)
-├── contact.html                    ← Formulaire + Calendly + carte zones
+├── coaching-individuel.html        ← Particuliers (transition, bilan, sens) + 2 vrais avis
+├── avis.html                       ← Tous les avis clients (Priorise) + module « Laisser un avis »
+├── blog.html                       ← Listing des articles (du plus récent au plus ancien)
+├── blog-article-1.html             ← "Manager en difficulté"
+├── blog-article-3.html             ← "100 premiers jours manager"
+├── blog-article-4.html             ← "La force du lien de confiance" (Charlotte)
+├── blog-article-5.html             ← "Et si c'était le bon moment…" (Charlotte)
+├── blog-article-6.html             ← "Le manager à l'ère de l'IA" (Charlotte)
+├── blog-article-7.html             ← "Être un bon expert ne suffit pas…" (Charlotte)
+├── blog-article-8.html             ← "Le chemin d'un coaching" (Charlotte)
+├── contact.html                    ← Formulaire + Calendly + lien avis
 ├── mentions-legales.html           ← Mentions légales (LCEN)
 ├── politique-confidentialite.html  ← Politique de confidentialité (RGPD)
 ├── cgv.html                        ← Conditions Générales de Vente (12 articles)
@@ -100,11 +107,14 @@ equilibre-coaching/
 │   ├── logo-cc-transparent.png     ← Logo footer (monogramme CC + texte, fond transparent)
 │   ├── favicon.png                 ← Monogramme CC (favicon)
 │   ├── charlotte-chatel.jpg        ← Photo de Charlotte (page à-propos)
+│   ├── article-*.jpg               ← Visuels des articles 4 à 8 (extraits des PDF, 1000×1000)
 │   └── [autres variantes logo]     ← Versions intermédiaires conservées
 │
 ├── STRATEGIE-SEO.md                ← Plan SEO 3 mois + 40 mots-clés
-└── DOCUMENTATION.md                ← Ce fichier (v2.0)
+└── DOCUMENTATION.md                ← Ce fichier (v2.1)
 ```
+
+**Archives hors site** (`/Users/julienbechkri/ChatelDev/archives-offres-a-venir/`, non publié) : `equicoaching.html`, `seminaires.html`, `blog-article-2.html` (article chevaux) et `section-accueil-equicoaching.html`. Offres mises de côté tant que Charlotte n'est pas prête ; à ressortir le jour où ces verticales seront lancées (menu, bas de page, cartes « Un service pour chaque besoin », filtre blog « Équicoaching » à remettre).
 
 ### Dépendances externes
 | Ressource | Usage | Chargement |
@@ -119,7 +129,7 @@ equilibre-coaching/
 
 ## 4. Design System
 
-Défini dans `css/style.css` via variables CSS (`:root`). Version actuelle : `?v=5`.
+Défini dans `css/style.css` via variables CSS (`:root`). Version actuelle : `?v=16`.
 
 ### Couleurs
 | Variable | Valeur | Usage |
@@ -170,18 +180,20 @@ Défini dans `css/style.css` via variables CSS (`:root`). Version actuelle : `?v
 - `.feature-grid`, `.feature-item`
 - `.faq-list`, `.faq-item`
 - `.form-group`, `.form-row`
-- `.zones-grid`, `.zone-tag`
+- `.zones-section`, `.zones-cartes`, `.zones-carte` (zones d'intervention de l'accueil)
+- `.hero-reperes` (repères sous le titre de l'accueil), `.diff-card` (carte « En pratique »)
+- `.avis-resume`, `.avis-lien`, `.avis-bandeau`, `.avis-colonnes`, `.avis-laisser` (avis clients)
 - `.article-content` (pour les articles de blog)
 - `.footer-logo-img` (filtre blanc, 100% largeur colonne)
 - `.reveal`, `.reveal-delay-1/2/3/4` (animations)
 - `.grid-2`, `.grid-3`, `.grid-4`
+- Vignettes d'articles : `.blog-card-image` en `aspect-ratio: 4/3`, image calée en haut (le texte est dans les visuels)
 
 ### Règles de fond par type de section
 | Section | Traitement |
 |---------|-----------|
-| `.page-hero` (toutes pages sauf équicoaching) | `linear-gradient(160deg,#FDFAF6 0%,#F7F2EC 50%,#F0E8DE 100%)` — texte sombre |
-| Hero équicoaching (spécial) | `linear-gradient(135deg,#C8D8CE,#D4DDE6,#DDD0BC)` — texte sombre sur pastel nature |
-| Sections sombres d'accent (`#4A6275`) | Blanc texte — utilisées ponctuellement pour le contraste (FAQ équicoaching, section séminaires) |
+| `.page-hero` (toutes pages) | `linear-gradient(160deg,#FDFAF6 0%,#F7F2EC 50%,#F0E8DE 100%)` — texte sombre |
+| Sections sombres d'accent (`#4A6275`) | Blanc texte — utilisées ponctuellement pour le contraste (carte « En visio » des zones, bloc Calendly) |
 | `.cta-banner` | Dégradé ivoire `#EFE8DF → #F5EFE8 → #EDE0D4` |
 | Footer | Fond ardoise foncé `#2A3A48`, texte blanc |
 
@@ -194,14 +206,16 @@ Défini dans `css/style.css` via variables CSS (`:root`). Version actuelle : `?v
 index.html
   ├── coaching-managers.html
   ├── coaching-entreprises.html
-  ├── equicoaching.html
-  ├── seminaires.html
+  ├── coaching-individuel.html
+  ├── avis.html
   ├── a-propos.html
+  ├── blog.html
   └── contact.html
 
-coaching-managers.html → coaching-entreprises.html, equicoaching.html, contact.html
-equicoaching.html → coaching-managers.html, seminaires.html, contact.html
-blog.html → blog-article-1/2/3.html
+coaching-managers.html → coaching-entreprises.html, coaching-individuel.html, avis.html, contact.html
+coaching-individuel.html / coaching-entreprises.html / contact.html → avis.html
+a-propos.html → LinkedIn de Charlotte (+ JSON-LD sameAs LinkedIn & Priorise)
+blog.html → blog-article-1/3/4/5/6/7/8.html
 
 Toutes les pages → mentions-legales.html, politique-confidentialite.html, cgv.html (footer)
 ```
@@ -214,7 +228,6 @@ Toutes les pages → mentions-legales.html, politique-confidentialite.html, cgv.
 | `[contact@charlotte-chatel-coaching.fr]` | Mentions légales, CGV, Politique conf., contact.html | Email professionnel réel |
 | `[+33 X XX XX XX XX]` | Mentions légales, contact.html | Téléphone réel |
 | `[votre-lien-calendly]` | contact.html | URL Calendly réelle |
-| `[Lien LinkedIn]` | Footer index.html | URL profil LinkedIn |
 | `[à compléter selon l'organisme adhérent]` | CGV art. 12 | Organisme médiateur consommation |
 
 ---
@@ -233,11 +246,12 @@ Chaque page possède :
 ### Mots-clés prioritaires
 | Page | Mot-clé principal |
 |------|------------------|
-| index.html | coaching entreprise Normandie |
-| coaching-managers.html | coaching manager Normandie, coach manager en difficulté |
-| equicoaching.html | équicoaching entreprise, coaching avec chevaux leadership |
+| index.html | coach professionnel Paris / Hauts-de-Seine / Évreux |
+| coaching-managers.html | coaching manager, coach prise de poste |
 | coaching-entreprises.html | coach RH entreprise, accompagnement DRH |
-| seminaires.html | séminaire coaching entreprise Normandie |
+| coaching-individuel.html | coaching transition professionnelle, reconversion |
+
+> ⚠️ Les `<title>`, meta descriptions, mots-clés et JSON-LD n'ont **pas encore** été révisés : ils citent encore Normandie, équicoaching, séminaires et « certifiée ICF ». Passe SEO complète prévue en fin de corrections.
 
 ---
 
@@ -265,10 +279,13 @@ git push origin main
 > ```
 
 ### Visualisation locale
+Ouvrir directement le fichier dans le navigateur (aucun serveur nécessaire) :
+`file:///Users/julienbechkri/ChatelDev/equilibre-coaching/index.html` — recharger avec Cmd+R (Cmd+Maj+R si le CSS ne se met pas à jour).
+
+Variante avec serveur (ex-adresse `http://localhost:4322/`) :
 ```bash
 cd /Users/julienbechkri/ChatelDev/equilibre-coaching
-python3 -m http.server 8080
-# Ouvrir http://localhost:8080
+python3 -m http.server 4322
 ```
 
 ### Domaine personnalisé (optionnel)
@@ -302,22 +319,30 @@ La charte graphique a été entièrement revue pour correspondre à la communica
 - **`overflow: hidden` supprimé de `.navbar-inner`** : causait le masquage des dropdowns derrière le contenu des pages. Le bouton "Prendre RDV" est maintenu en place par `white-space: nowrap; flex-shrink: 0` sur `.nav-cta`.
 - **`z-index: 1100` sur `.dropdown`** : assure l'affichage au premier plan sur toutes les pages.
 - **`filter: brightness(0) invert(1)` sur `.footer-logo-img`** : permet d'utiliser le même PNG transparent en noir sur fond clair (navbar) et en blanc sur fond sombre (footer) sans dupliquer le fichier.
-- **Cache busting `?v=5`** sur `css/style.css` : incrémenté à chaque modification importante du CSS pour forcer le rechargement navigateur.
+- **Cache busting `?v=N`** sur `css/style.css` (actuellement `v=16`) : incrémenté à chaque modification importante du CSS pour forcer le rechargement navigateur.
 - **`git config http.postBuffer 524288000`** : configuré pour permettre le push de commits incluant des fichiers image (> 1 Mo chacun).
 - **`css/mobile.css` séparé** : les inline styles du HTML ne peuvent pas être overridés par des media queries classiques sans `!important`. Ce fichier centralise tous les overrides responsive.
 
 ### Sections sombres intentionnelles (`background:#4A6275`)
 Certaines sections utilisent délibérément le fond ardoise foncé pour créer du contraste visuel :
-- Équicoaching : section "4 idées reçues"
-- Séminaires : section "Intégrez l'équicoaching"
 - Contact : bloc Calendly placeholder
 - Coaching managers : bloc "Zones d'intervention"
-- Index : section équicoaching focus
+- Index : carte « En visio » des zones d'intervention
 Ces sections gardent du texte blanc/clair — **ne pas les passer en texte sombre**.
 
 ### Décisions UX notables
 - **Panneau hero droit masqué sur mobile** : le bloc "Ce que vous allez obtenir" est caché sur mobile pour que le CTA reste visible sans scroll.
-- **Hero équicoaching atmosphérique** : seule page avec un hero non-ivoire. Fond pastel nature (sauge/ardoise/sable) pour évoquer l'univers cheval/nature sans être sombre.
+- **Accroche de l'accueil** : « Prendre du recul pour mieux avancer. Pour vos équipes comme pour vous-même. » — parle aux deux cibles.
+- **Repères vrais à la place des compteurs** (accueil et À propos) : 15 ans d'expérience RH · Entreprises & particuliers · Évreux · Paris · 4,8/5 avis.
+- **Avis** affichés en « Prénom I. », note moyenne calculée sur les avis uniques ; mention légale de provenance sur `avis.html`.
+
+### Procédure : publier un nouvel article
+1. Extraire l'image du PDF (PyMuPDF) → JPEG ~1000 px dans `images/article-<slug>.jpg`.
+2. Créer `blog-article-N.html` à partir du dernier article (head SEO + JSON-LD `datePublished`, hero, corps `.article-content`, « À lire aussi », CTA).
+3. Reprendre le texte de l'auteure fidèlement, corriger seulement les fautes de frappe.
+4. `blog.html` : passer l'article « À la une » et ajouter sa carte en tête de grille (`data-category`).
+5. `index.html` : garder les 3 articles les plus récents.
+6. Ajouter le lien dans la colonne « Blog » du bas de page des pages blog.
 
 ---
 
@@ -329,13 +354,18 @@ Ces sections gardent du texte blanc/clair — **ne pas les passer en texte sombr
 | v1.1 | Avril 2026 | Ajout `DOCUMENTATION.md` |
 | v1.2 | Avril 2026 | Fix responsive mobile — `css/mobile.css` injecté dans les 12 pages |
 | v2.0 | Septembre 2026 | Refonte design complète — nouvelle charte Charlotte Chatel Coaching (logo, couleurs pastels, typographie), pages légales, corrections navbar |
+| v2.1 | Novembre 2026 | Retours de Charlotte : 5 nouveaux articles (4 à 8) + vignettes 4:3 ; accueil repositionné entreprises **et** particuliers (accroche, texte, repères vrais, « Ma différence » + carte « En pratique », bloc « Vous ne savez pas par où commencer ? », zones Paris / 92 / Évreux / visio) ; suppression des faux éléments (compteurs, « Ils m'ont fait confiance », faux témoignages) ; vrais avis Priorise + page `avis.html` ; équicoaching et séminaires retirés et archivés hors site ; encart « Ces situations vous parlent » déplacé vers Coaching managers ; À propos réécrite avec le vrai parcours, les vraies formations et un lien LinkedIn |
 
 ---
 
 ## 10. Prochaines étapes
 
 ### Urgent (avant toute communication)
-- [ ] Remplacer tous les placeholders : SIRET, adresse, email, téléphone, Calendly, LinkedIn
+- [ ] Confirmer si la certification IFOD (RNCP 6, fin déc. 2026) est obtenue avant d'afficher « coach certifiée »
+- [ ] Remplacer « certifiée ICF » partout (bas de page, signatures d'articles, hero/textes À propos, CGV…) par la formulation validée
+- [ ] Passe SEO : titres, meta descriptions, mots-clés, JSON-LD (retirer Normandie seule, équicoaching, séminaires)
+- [ ] Revoir les textes encore non validés : hero de l'À propos, « Ce que mon background RH change », section « Comment ça se passe » de l'accueil, signatures d'articles (« praticienne en équicoaching »)
+- [ ] Remplacer tous les placeholders : SIRET, adresse, email, téléphone, Calendly
 - [ ] Mettre à jour les `<link rel="canonical">` avec le vrai domaine
 - [ ] Vérifier les pages légales avec un juriste ou via LegalPlace/Captain Contrat
 
@@ -349,7 +379,10 @@ Ces sections gardent du texte blanc/clair — **ne pas les passer en texte sombr
 - [ ] Google Analytics 4 ou Plausible (+ mise à jour politique de confidentialité)
 - [ ] Google Search Console + sitemap XML
 - [ ] Google Business Profile (Évreux)
-- [ ] Témoignages clients réels
+- [x] Témoignages clients réels (avis Priorise)
+- [ ] Ajouter le lien « Avis clients » dans le bas de page de toutes les pages (fait sur l'accueil uniquement)
+- [ ] Vignettes illustrées pour les articles 1 et 3 (encore dégradé + icône)
+- [ ] Limiter la liste « Blog » du bas de page aux articles récents
 - [ ] Optimisation images (WebP, lazy loading)
 
 ### Long terme (v3)
@@ -359,4 +392,4 @@ Ces sections gardent du texte blanc/clair — **ne pas les passer en texte sombr
 
 ---
 
-*Dernière mise à jour : septembre 2026 — v2.0*
+*Dernière mise à jour : 29 novembre 2026 — v2.1*
